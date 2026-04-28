@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>ClinicFlow - Documentação Completa do Projeto</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            line-height: 1.7;
+            color: #1e293b;
+            background: #f8fafc;
+            padding: 40px 20px;
+        }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 48px; border-radius: 16px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        h1 { font-size: 2.2rem; color: #0f766e; margin-bottom: 8px; }
+        .subtitle { color: #64748b; font-size: 1.1rem; margin-bottom: 32px; }
+        h2 { font-size: 1.5rem; color: #0f766e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0; }
+        h3 { font-size: 1.2rem; color: #1e293b; margin-top: 24px; margin-bottom: 12px; }
+        p, li { color: #475569; margin-bottom: 12px; }
+        ul, ol { margin-left: 24px; margin-bottom: 16px; }
+        li { margin-bottom: 8px; }
+        .highlight-box {
+            background: linear-gradient(135deg, #f0fdf4, #e0f2fe);
+            border-left: 4px solid #0f766e;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .warning-box {
+            background: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+        .code-block {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 16px;
+            border-radius: 8px;
+            font-family: 'Consolas', monospace;
+            font-size: 0.9rem;
+            overflow-x: auto;
+            margin: 12px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        th {
+            background: #f1f5f9;
+            font-weight: 600;
+            color: #0f766e;
+        }
+        tr:hover { background: #f8fafc; }
+        .step-number {
+            display: inline-flex;
+            width: 28px;
+            height: 28px;
+            background: #0f766e;
+            color: white;
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+        .page-break { page-break-before: always; }
+        @media print {
+            body { background: white; padding: 0; }
+            .container { box-shadow: none; max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🏥 ClinicFlow Brasil</h1>
+    <p class="subtitle">Documentação Completa do Projeto — Vertical SaaS + Fintech para Clínicas de Estética e Odontologia</p>
+
+    <div class="highlight-box">
+        <strong>Resumo Executivo:</strong> O ClinicFlow é uma plataforma 3-em-1 (Fintech + Gestão + AI) para clínicas de estética, odontologia e cirurgia plástica. O modelo já foi validado internacionalmente e no Brasil pelo Capim (US$ 10M ARR). O diferencial é ser pioneiro no nicho de estética com financiamento integrado, em um mercado de SaaS vertical brasileiro com whitespace de US$ 1,5–3,75 bilhões/ano.
+    </div>
+
+    <h2>1. Modelo de Negócio Detalhado</h2>
+
+    <h3>1.1 Receita Recorrente (SaaS)</h3>
+    <table>
+        <tr><th>Plano</th><th>Preço/Mês</th><th>Público-Alvo</th><th>Funcionalidades</th></tr>
+        <tr><td>Básico</td><td>R$ 97</td><td>Clínicas iniciantes</td><td>Agenda, 200 pacientes, financeiro básico</td></tr>
+        <tr><td>Pro</td><td>R$ 197</td><td>Clínicas em crescimento</td><td>Tudo + Financiamento + Prontuário + Fotos + Relatórios</td></tr>
+        <tr><td>Premium</td><td>R$ 297</td><td>Clínicas de alto padrão</td><td>Tudo + AI + Multi-unidades + API + Suporte prioritário</td></tr>
+    </table>
+
+    <h3>1.2 Receita Transacional (Fintech)</h3>
+    <p>Esta é a <strong>alavanca de crescimento</strong>. Você não empresta dinheiro — atua como correspondente bancário.</p>
+    <table>
+        <tr><th>Métrica</th><th>Valor</th><th>Observação</th></tr>
+        <tr><td>Taxa de juros ao paciente</td><td>1,49% – 2,99% a.m.</td><td>Varia pelo perfil de crédito (Open Finance)</td></tr>
+        <tr><td>Comissão ClinicFlow</td><td>0,5% – 2,0% do valor</td><td>Paga pela instituição financeira parceira</td></tr>
+        <tr><td>Ticket médio financiado</td><td>R$ 3.500</td><td>Estética: harmonização, implante capilar</td></tr>
+        <tr><td>Conversão de desistentes</td><td>70%</td><td>Pacientes que voltam com opção de parcelar</td></tr>
+    </table>
+
+    <h3>1.3 Projeção Financeira (Conservadora)</h3>
+    <table>
+        <tr><th>Mês</th><th>Clínicas</th><th>MRR SaaS</th><th>Receita Fintech</th><th>Total/Mês</th></tr>
+        <tr><td>1</td><td>10</td><td>R$ 1.970</td><td>R$ 3.000</td><td>R$ 4.970</td></tr>
+        <tr><td>6</td><td>80</td><td>R$ 15.760</td><td>R$ 38.400</td><td>R$ 54.160</td></tr>
+        <tr><td>12</td><td>250</td><td>R$ 49.250</td><td>R$ 150.000</td><td>R$ 199.250</td></tr>
+        <tr><td>24</td><td>800</td><td>R$ 157.600</td><td>R$ 640.000</td><td>R$ 797.600</td></tr>
+        <tr><td>30</td><td>1.200</td><td>R$ 236.400</td><td>R$ 1.080.000</td><td>R$ 1.316.400</td></tr>
+    </table>
+    <p><strong>Break-even:</strong> Mês 3–4 com 40–50 clínicas ativas.</p>
+
+    <h2>2. Arquitetura Técnica</h2>
+
+    <h3>2.1 Stack Tecnológico Recomendado (MVP)</h3>
+    <table>
+        <tr><th>Camada</th><th>Tecnologia</th><th>Custo Estimado</th><th>Por quê</th></tr>
+        <tr><td>Frontend</td><td>Next.js 14 + Tailwind CSS</td><td>Gratuito</td><td>SEO nativo, performance, escalabilidade</td></tr>
+        <tr><td>Backend/DB</td><td>Supabase (PostgreSQL)</td><td>Gratuito até 500k reqs/mês</td><td>Auth, Row Level Security, Storage, Realtime</td></tr>
+        <tr><td>Auth</td><td>Supabase Auth / Clerk</td><td>Gratuito até 10k usuários</td><td>Social login, MFA, sessões seguras</td></tr>
+        <tr><td>Payments</td><td>Stripe / Asaas</td><td>2,99% + R$ 0,10</td><td>Recorrência, boletos, Pix automático</td></tr>
+        <tr><td>Crédito (Fintech)</td><td>Parceria BaaS (Dock/Santander)</td><td>Revenue share</td><td>Você não precisa ser banco</td></tr>
+        <tr><td>AI Transcrição</td><td>OpenAI Whisper + GPT-4o</td><td>US$ 0,006/min</td><td>Transcreve consulta e gera prontuário</td></tr>
+        <tr><td>Hospedagem</td><td>Vercel (frontend) + Supabase</td><td>Gratuito (hobby)</td><td>Deploy automático, CDN global</td></tr>
+        <tr><td>Email/SMS</td><td>Resend + Twilio</td><td>US$ 0,10/SMS</td><td>Confirmação de agendamento, lembretes</td></tr>
+    </table>
+
+    <h3>2.2 Estrutura de Dados (Simplificada)</h3>
+    <div class="code-block">
+tables:
+  clinics:
+    - id, name, cnpj, address, plan, created_at
+
+  users (professionals):
+    - id, clinic_id, name, email, role, crm_cro
+
+  patients:
+    - id, clinic_id, name, cpf, phone, email, birth_date, health_history
+
+  appointments:
+    - id, clinic_id, patient_id, professional_id, datetime, status, notes
+
+  medical_records:
+    - id, patient_id, appointment_id, content, photos[], ai_summary, created_at
+
+  credit_applications:
+    - id, patient_id, clinic_id, amount, installments, status, partner_id, approved_at
+
+  transactions:
+    - id, clinic_id, amount, type, status, stripe_id, created_at
+    </div>
+
+    <h3>2.3 Fluxo de Dados — Financiamento de Paciente</h3>
+    <ol>
+        <li><strong>Simulação:</strong> Profissional insere valor na plataforma → sistema calcula parcelas via API do parceiro.</li>
+        <li><strong>Aplicação:</strong> Paciente recebe link SMS/WhatsApp → preenche dados e autoriza consulta Open Finance.</li>
+        <li><strong>Análise:</strong> Parceiro BaaS consulta CPF, renda, histórico → aprovação em 30s (score > 600) ou análise manual.</li>
+        <li><strong>Liberação:</strong> Aprovado → dinheiro vai para conta da clínica em D+1. Paciente parcela com parceiro.</li>
+        <li><strong>Comissão:</strong> Parceiro repassa 0,5%–2% do valor para ClinicFlow no mês seguinte.</li>
+    </ol>
+
+    <h2>3. Fluxo de Integração com Fintechs (Passo a Passo)</h2>
+
+    <div class="warning-box">
+        <strong>⚠️ Importante:</strong> Você NÃO precisa ser uma instituição financeira. Existem 3 caminhos legais para oferecer crédito:
+    </div>
+
+    <h3>Opção A: Correspondente Bancário (Recomendada para MVP)</h3>
+    <ul>
+        <li>Você se cadastra como <strong>correspondente bancário</strong> de um banco/SCP já autorizado pelo Bacen.</li>
+        <li>Registro no <strong>COSIF</strong> (Cadastro de Correspondentes no Sistema Financeiro).</li>
+        <li>Custo: gratuito. Requisito: contrato com instituição financeira.</li>
+        <li><strong>Parceiros no Brasil:</strong> Banco Bari, C6 Bank (programa de correspondentes), Mercado Pago, Dock.</li>
+    </ul>
+
+    <h3>Opção B: Parceria com Fintech de Crédito (Mais rápido)</h3>
+    <ul>
+        <li>Integre via API com fintechs que já têm carteira de crédito e querem canais de distribuição.</li>
+        <li>Você é o <strong>originador</strong> (traz o cliente), a fintech é a <strong>underwriter</strong> (assume o risco).</li>
+        <li><strong>Empresas para contato:</strong> Creditas (crédito com garantia), Adiante, BizCapital, Foxbit (para cripto-garantia).</li>
+        <li>Modelo de split: 70% fintech / 30% ClinicFlow sobre os juros, ou comissão fixa por originação.</li>
+    </ul>
+
+    <h3>Opção C: Sociedade de Crédito Direto (SCD) — Futuro</h3>
+    <ul>
+        <li>Quando o volume justificar (R$ 500k+/mês em crédito originado), você pode solicitar autorização de SCD ao Bacen.</li>
+        <li>Capital mínimo: R$ 10 milhões (ou R$ 1 milhão para SCD simplificada, dependendo da regulamentação vigente).</li>
+        <li>Permite captar recursos via crowdfunding de dívida (Debentures simplificadas).</li>
+    </ul>
+
+    <h3>3.1 Documentação Necessária (Opção A — Correspondente)</h3>
+    <ol>
+        <li>Contrato de prestação de serviços com a instituição financeira.</li>
+        <li>Certificado digital (e-CPF ou e-CNPJ) para registro no COSIF.</li>
+        <li>Curso de correspondente bancário (online, 4h, gratuito em algumas instituições).</li>
+        <li>Política de PLD/FTP (Prevenção à Lavagem de Dinheiro) — modelo disponível no site do Bacen.</li>
+        <li>Termos de uso e política de privacidade revisados por advogado (LGPD + dados de saúde).</li>
+    </ol>
+
+    <h2>4. Estratégia de Aquisição Orgânica (Sem Anúncios)</h2>
+
+    <h3>4.1 Conteúdo Educativo (SEO + Redes Sociais)</h3>
+    <table>
+        <tr><th>Canal</th><th>Frequência</th><th>Tipo de Conteúdo</th><th>Objetivo</th></tr>
+        <tr><td>Blog/SEO</td><td>3x/semana</td><td>"Como oferecer financiamento em clínica de estética"</td><td>Tráfego qualificado (donos de clínica)</td></tr>
+        <tr><td>Instagram</td><td>2x/dia</td><td>Carrossel: antes/depois + dica de gestão</td><td>Autoridade e reconhecimento de marca</td></tr>
+        <tr><td>TikTok/Reels</td><td>1x/dia</td><td>"Dia de gestão na clínica" + cases reais</td><td>Viralização e alcance orgânico</td></tr>
+        <tr><td>YouTube</td><td>1x/semana</td><td>Webinars gravados: "Como dobrar o faturamento"</td><td>Autoridade técnica + leads quentes</td></tr>
+        <tr><td>LinkedIn</td><td>3x/semana</td><td>Artigos sobre empreendedorismo em saúde</td><td>Networking com investidores e parceiros</td></tr>
+    </table>
+
+    <h3>4.2 Parcerias Estratégicas (Canal Indireto)</h3>
+    <ul>
+        <li><strong>Distribuidoras de produtos de estética:</strong> Elas vendem ácido hialurônico, toxina botulínica etc. para clínicas. Ofereça comissão de 20% do primeiro mês de assinatura para cada clínica indicada.</li>
+        <li><strong>Consultores de marketing para clínicas:</strong> Eles já vendem para seu público-alvo. Seja o "produto de gestão" que eles oferecem no pacote.</li>
+        <li><strong>Associações profissionais:</strong> CRO (Odontologia), SBCP (Cirurgia Plástica), SBME (Estética). Palestre nos eventos como patrocinador bronze.</li>
+    </ul>
+
+    <h3>4.3 Indicação Viral (Loop de Crescimento)</h3>
+    <div class="code-block">
+Mecânica:
+1. Clínica A indica Clínica B → ganha 1 mês grátis no plano Pro
+2. Clínica B assina → ganha desconto de 20% no primeiro mês
+3. Se Clínica B ativar financiamento → Clínica A ganha R$ 50 em crédito
+4. Loop: Clínica B indica C → ciclo se repete
+
+Taxa de viralidade (K-factor) alvo: 0,3 (cada cliente traz 0,3 novo)
+    </div>
+
+    <h2>5. Roadmap de Desenvolvimento (24 Semanas)</h2>
+
+    <h3>Fase 1: Validação (Semanas 1–4)</h3>
+    <ul>
+        <li>Semana 1: Entrevistar 20 donos de clínica de estética (perguntar sobre desistência por dinheiro e tempo com papelada).</li>
+        <li>Semana 2: Criar landing page (o site que você recebeu) + perfis nas redes sociais.</li>
+        <li>Semana 3: Captar 100 inscrições na lista de espera via conteúdo orgânico.</li>
+        <li>Semana 4: Se 100 inscrições → prosseguir. Se < 50 → pivotar nicho (testar odontologia).</li>
+    </ul>
+
+    <h3>Fase 2: MVP Técnico (Semanas 5–12)</h3>
+    <ul>
+        <li>Semanas 5–6: Setup do projeto (Next.js + Supabase + Auth). Contratar dev freelancer (R$ 5.000–8.000 no Workana).</li>
+        <li>Semanas 7–8: Módulo de agenda + cadastro de pacientes + prontuário básico.</li>
+        <li>Semanas 9–10: Integração com parceiro de crédito (API de simulação). Fechar contrato de correspondente.</li>
+        <li>Semanas 11–12: Beta fechado com 5 clínicas. Coletar feedback diário.</li>
+    </ul>
+
+    <h3>Fase 3: Lançamento (Semanas 13–16)</h3>
+    <ul>
+        <li>Semana 13: Lançamento público com oferta "30 dias grátis + taxa zero no primeiro financiamento".</li>
+        <li>Semanas 14–16: Vendas diretas (ligar para as 100 da lista de espera). Meta: 30 clínicas ativas.</li>
+    </ul>
+
+    <h3>Fase 4: Crescimento (Semanas 17–24)</h3>
+    <ul>
+        <li>Semanas 17–18: Implementar módulo AI (transcrição Whisper + GPT-4o).</li>
+        <li>Semanas 19–20: Programa de indicação + parcerias com distribuidoras.</li>
+        <li>Semanas 21–22: SEO técnico + blog com 50 artigos.</li>
+        <li>Semanas 23–24: Expandir para odontologia (mesma base de código, diferente anamnese).</li>
+    </ul>
+
+    <h2>6. Aspectos Legais e Compliance</h2>
+
+    <h3>6.1 LGPD e Dados de Saúde</h3>
+    <ul>
+        <li>Dados de saúde são <strong>dados sensíveis</strong> (art. 5º, II e art. 11 da LGPD). Exige base legal específica (consentimento ou legítimo interesse com garantias).</li>
+        <li>Contrate um advogado especializado para elaborar: Termos de Uso, Política de Privacidade, Termo de Consentimento Livre e Específico.</li>
+        <li>Custo estimado: R$ 2.000–4.000 (advogado + revisão).</li>
+        <li>Registre-se como <strong>controlador</strong> na ANPD (quando obrigatório para sua faixa de faturamento).</li>
+    </ul>
+
+    <h3>6.2 Regulamentação da Saúde</h3>
+    <ul>
+        <li>Prontuário eletrônico deve seguir as diretrizes do CFM (Conselho Federal de Medicina) ou CFO (Odontologia), conforme o nicho.</li>
+        <li>Assinatura digital: use certificado ICP-Brasil (DocuSign, ClickSign) para prescrições e termos.</li>
+        <li>Se atender odontologia: respeitar as normas do CRO sobre publicidade (não pode prometer resultados).</li>
+    </ul>
+
+    <h3>6.3 Estrutura Societária Recomendada</h3>
+    <table>
+        <tr><th>Fase</th><th>Modelo</th><th>Observação</th></tr>
+        <tr><td>MVP (0–6 meses)</td><td>MEI ou SLU (Sociedade Limitada Unipessoal)</td><td>Simples, baixo custo contábil</td></tr>
+        <tr><td>Crescimento (6–18 meses)</td><td>LTDA com 2 sócios</td><td>Proteção patrimonial + investidor anjo</td></tr>
+        <tr><td>Escala (18+ meses)</td><td>LTDA ou S.A.</td><td>Para rodadas de VC/PE</td></tr>
+    </table>
+
+    <h2>7. Métricas e KPIs de Acompanhamento</h2>
+    <table>
+        <tr><th>Métrica</th><th>Alvo Mês 6</th><th>Alvo Mês 12</th><th>Ferramenta</th></tr>
+        <tr><td>MRR (Monthly Recurring Revenue)</td><td>R$ 15.000</td><td>R$ 50.000</td><td>Stripe Dashboard + Planilha</td></tr>
+        <tr><td>Churn Rate (mensal)</td><td>< 8%</td><td>< 5%</td><td>Supabase + Mixpanel</td></tr>
+        <tr><td>LTV (Lifetime Value)</td><td>R$ 2.400</td><td>R$ 4.800</td><td>(Média mensal × tempo médio)</td></tr>
+        <tr><td>CAC (Customer Acquisition Cost)</td><td>< R$ 300</td><td>< R$ 200</td><td>(Gastos marketing ÷ clientes)</td></tr>
+        <tr><td>NPS (Net Promoter Score)</td><td>> 40</td><td>> 50</td><td>Typeform / Hotjar</td></tr>
+        <tr><td>Taxa de aprovação de crédito</td><td>> 60%</td><td>> 70%</td><td>Dashboard interno</td></tr>
+        <tr><td>GMV financiado/mês</td><td>R$ 500k</td><td>R$ 2M</td><td>Dashboard interno</td></tr>
+    </table>
+
+    <h2>8. Riscos e Mitigações</h2>
+    <table>
+        <tr><th>Risco</th><th>Probabilidade</th><th>Impacto</th><th>Mitigação</th></tr>
+        <tr><td>Parceiro fintech quebra ou muda regras</td><td>Média</td><td>Alto</td><td>Ter 2 parceiros simultâneos desde o início</td></tr>
+        <tr><td>Inadimplência alta dos pacientes</td><td>Baixa</td><td>Médio</td><td>Risco é do parceiro, não seu (correspondente)</td></tr>
+        <tr><td>Concorrência de big tech (iFood de saúde)</td><td>Média</td><td>Alto</td><td>Foco no nicho vertical + relacionamento humano</td></tr>
+        <tr><td>Regulamentação muda (Open Finance)</td><td>Baixa</td><td>Médio</td><td>Acompanhar FEBRABAN e Bacen mensalmente</td></tr>
+        <tr><td>Dificuldade de adoção em cidades pequenas</td><td>Média</td><td>Médio</td><td>Modo offline (PWA) + suporte por WhatsApp</td></tr>
+    </table>
+
+    <h2>9. Checklist de Lançamento (Próximos 30 Dias)</h2>
+    <ol>
+        <li><input type="checkbox"> Registrar domínio clinicflow.com.br (ou similar disponível)</li>
+        <li><input type="checkbox"> Subir landing page (arquivos fornecidos) em hospedagem (Vercel/Netlify)</li>
+        <li><input type="checkbox"> Criar Instagram, TikTok e LinkedIn da marca</li>
+        <li><input type="checkbox"> Listar 50 clínicas de estética na sua cidade para abordagem</li>
+        <li><input type="checkbox"> Agendar 20 entrevistas de validação (oferecer café em troca de 30min)</li>
+        <li><input type="checkbox"> Abrir MEI para a operação</li>
+        <li><input type="checkbox"> Contratar advogado para revisar termos de uso (LGPD)</li>
+        <li><input type="checkbox"> Contatar 3 fintechs para proposta de parceria/correspondente</li>
+        <li><input type="checkbox"> Definir nome da marca e registrar marca no INPI (opcional, mas recomendado)</li>
+        <li><input type="checkbox"> Criar conta no Stripe/Asaas para cobrança recorrente futura</li>
+    </ol>
+
+    <div class="highlight-box">
+        <strong>💡 Dica Final:</strong> Não tente construir tudo de uma vez. O segredo de startups validadas como o Capim é o <strong>"wedge"</strong>: comece com UMA funcionalidade que resolve UMA dor enorme (financiamento para pacientes), e depois expanda para gestão completa. Seus primeiros clientes virão pelo crédito, ficarão pelo software.
+    </div>
+
+    <p style="margin-top: 40px; text-align: center; color: #64748b; font-size: 0.9rem;">
+        Documento gerado em 27 de abril de 2026. ClinicFlow é um projeto conceitual para fins de empreendedorismo.<br>
+        Antes de implementar, consulte advogados, contadores e especialistas em regulamentação financeira.
+    </p>
+</div>
+</body>
+</html>

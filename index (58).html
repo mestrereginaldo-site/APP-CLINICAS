@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClinicFlow - Financie seus pacientes e organize sua clínica</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-heartbeat"></i>
+                <span>ClinicFlow</span>
+            </div>
+            <div class="nav-links">
+                <a href="#funcionalidades">Funcionalidades</a>
+                <a href="#precos">Preços</a>
+                <a href="#demo">Demo</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="nav-cta">
+                <a href="dashboard.html" class="btn btn-outline">Entrar</a>
+                <a href="#precos" class="btn btn-primary">Teste Grátis 30 Dias</a>
+            </div>
+            <button class="mobile-menu" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge">
+                        <i class="fas fa-star"></i>
+                        <span>Já ajudamos 200+ clínicas a crescerem</span>
+                    </div>
+                    <h1>A única plataforma que <span class="highlight">financia os tratamentos</span> dos seus pacientes e organiza sua clínica automaticamente</h1>
+                    <p class="hero-subtitle">Deixe a papelada e a perda de pacientes para trás. Em uma só ferramenta, você gerencia agendamentos, prontuários e oferece parcelamento aprovado em segundos.</p>
+                    <div class="hero-cta">
+                        <a href="#precos" class="btn btn-primary btn-large">
+                            <i class="fas fa-rocket"></i>
+                            Começar Grátis por 30 Dias
+                        </a>
+                        <a href="#demo" class="btn btn-ghost btn-large">
+                            <i class="fas fa-play-circle"></i>
+                            Ver Demo
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">R$ 12M+</span>
+                            <span class="stat-label">em crédito aprovado</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">clínicas ativas</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">taxa de aprovação</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="dashboard-mockup">
+                        <div class="mockup-header">
+                            <div class="mockup-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="mockup-title">ClinicFlow Dashboard</span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-sidebar">
+                                <div class="mockup-nav-item active"><i class="fas fa-home"></i></div>
+                                <div class="mockup-nav-item"><i class="fas fa-calendar"></i></div>
+                                <div class="mockup-nav-item"><i class="fas fa-users"></i></div>
+                                <div class="mockup-nav-item"><i class="fas fa-file-medical"></i></div>
+                                <div class="mockup-nav-item"><i class="fas fa-chart-line"></i></div>
+                            </div>
+                            <div class="mockup-content">
+                                <div class="mockup-cards">
+                                    <div class="mockup-card">
+                                        <span class="mockup-label">Faturamento (Mês)</span>
+                                        <span class="mockup-value">R$ 47.350</span>
+                                        <span class="mockup-trend up">+23% <i class="fas fa-arrow-up"></i></span>
+                                    </div>
+                                    <div class="mockup-card">
+                                        <span class="mockup-label">Pacientes Novos</span>
+                                        <span class="mockup-value">34</span>
+                                        <span class="mockup-trend up">+12% <i class="fas fa-arrow-up"></i></span>
+                                    </div>
+                                    <div class="mockup-card">
+                                        <span class="mockup-label">Crédito Aprovado</span>
+                                        <span class="mockup-value">R$ 18.200</span>
+                                        <span class="mockup-trend up">+45% <i class="fas fa-arrow-up"></i></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-chart">
+                                    <div class="chart-bar" style="height: 40%"></div>
+                                    <div class="chart-bar" style="height: 65%"></div>
+                                    <div class="chart-bar" style="height: 50%"></div>
+                                    <div class="chart-bar" style="height: 80%"></div>
+                                    <div class="chart-bar" style="height: 70%"></div>
+                                    <div class="chart-bar active" style="height: 95%"></div>
+                                    <div class="chart-bar" style="height: 60%"></div>
+                                </div>
+                                <div class="mockup-list">
+                                    <div class="mockup-list-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Financiamento de Maria aprovado - R$ 3.500</span>
+                                    </div>
+                                    <div class="mockup-list-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Novo agendamento - Dr. Ana - 14:00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem" id="problema">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">O Problema</span>
+                <h2>Sua clínica perde dinheiro todos os dias...</h2>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Paciente desiste por falta de dinheiro</h3>
+                    <p>30-40% dos pacientes abandonam o tratamento quando descobrem que precisam pagar à vista. Você perde a venda e o paciente perde a autoestima.</p>
+                    <div class="problem-stat">Perda média: <strong>R$ 8.500/mês</strong></div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>2 horas perdidas com papelada</h3>
+                    <p>Prontuários em papel, planilhas de Excel, anotações perdidas. O tempo que você deveria usar para atender, gera em burocracia.</p>
+                    <div class="problem-stat">Tempo perdido: <strong>10h/semana</strong></div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Sistemas genéricos que não entendem estética</h3>
+                    <p>Softwares de gestão foram feitos para lojas e restaurantes. Sua clínica precisa de anamnese específica, fotos comparativas e evolução de tratamento.</p>
+                    <div class="problem-stat">Adoção: <strong>menos de 20%</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution" id="funcionalidades">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">A Solução</span>
+                <h2>Tudo que sua clínica precisa em um só lugar</h2>
+            </div>
+            <div class="solution-grid">
+                <div class="solution-card featured">
+                    <div class="solution-badge">Mais Popular</div>
+                    <div class="solution-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Financiamento Integrado</h3>
+                    <p>Ofereça parcelamento para seus pacientes com aprovação em <strong>30 segundos</strong>. O dinheiro cai na sua conta em 1 dia útil. Você recebe à vista, o paciente paga parcelado.</p>
+                    <ul class="solution-list">
+                        <li><i class="fas fa-check"></i> Aprovação via Pix/Open Finance</li>
+                        <li><i class="fas fa-check"></i> Sem consulta ao SPC/Serasa em alguns casos</li>
+                        <li><i class="fas fa-check"></i> Taxas competitivas (1,99% a.m.)</li>
+                        <li><i class="fas fa-check"></i> Você recebe 100% do valor</li>
+                    </ul>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Gestão Completa</h3>
+                    <p>Agenda inteligente, prontuário eletrônico, estoque e financeiro. Tudo pensado para o fluxo de trabalho de uma clínica de estética ou odontologia.</p>
+                    <ul class="solution-list">
+                        <li><i class="fas fa-check"></i> Agenda online com confirmação automática</li>
+                        <li><i class="fas fa-check"></i> Prontuário com fotos comparativas</li>
+                        <li><i class="fas fa-check"></i> Controle de estoque de produtos</li>
+                        <li><i class="fas fa-check"></i> Emissão de NFSe integrada</li>
+                    </ul>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Assistente</h3>
+                    <p>Nossa inteligência artificial transcreve a consulta e gera o prontuário automaticamente. Economize 2 horas por dia de digitação.</p>
+                    <ul class="solution-list">
+                        <li><i class="fas fa-check"></i> Transcrição de áudio em tempo real</li>
+                        <li><i class="fas fa-check"></i> Geração automática de prescrição</li>
+                        <li><i class="fas fa-check"></i> Sugestão de tratamentos</li>
+                        <li><i class="fas fa-check"></i> 100% em conformidade com LGPD</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Como Funciona</span>
+                <h2>De paciente indeciso a tratamento confirmado em 3 passos</h2>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Paciente simula o crédito</h3>
+                        <p>Durante a consulta, você insere o valor do tratamento no ClinicFlow. O paciente preenche os dados no celular ou tablet em 30 segundos.</p>
+                    </div>
+                </div>
+                <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Aprovação instantânea</h3>
+                        <p>Nosso motor de crédito analisa em tempo real via Open Finance. Aprovação em segundos, sem burocracia de banco tradicional.</p>
+                    </div>
+                </div>
+                <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Você recebe, ele parcela</h3>
+                        <p>O dinheiro cai na conta da clínica em até 1 dia útil. O paciente parcela em até 24x. Você não assume o risco de inadimplência.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator" id="demo">
+        <div class="container">
+            <div class="calculator-grid">
+                <div class="calculator-content">
+                    <span class="section-tag">Simulador de ROI</span>
+                    <h2>Quanto sua clínica pode ganhar com o ClinicFlow?</h2>
+                    <p>Ajuste os números abaixo e veja o impacto real na sua receita mensal.</p>
+
+                    <div class="calc-inputs">
+                        <div class="calc-group">
+                            <label>Pacientes atendidos por mês</label>
+                            <input type="range" id="patients" min="10" max="200" value="40" oninput="updateCalc()">
+                            <span class="calc-value" id="patients-val">40</span>
+                        </div>
+                        <div class="calc-group">
+                            <label>Ticket médio do tratamento (R$)</label>
+                            <input type="range" id="ticket" min="500" max="10000" value="2500" step="100" oninput="updateCalc()">
+                            <span class="calc-value" id="ticket-val">R$ 2.500</span>
+                        </div>
+                        <div class="calc-group">
+                            <label>% de pacientes que desistem por falta de dinheiro</label>
+                            <input type="range" id="dropoff" min="5" max="50" value="30" oninput="updateCalc()">
+                            <span class="calc-value" id="dropoff-val">30%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="calculator-result">
+                    <div class="result-card">
+                        <span class="result-label">Receita perdida hoje</span>
+                        <span class="result-value loss" id="lost-revenue">R$ 30.000</span>
+                        <span class="result-sublabel">por mês</span>
+                    </div>
+                    <div class="result-card highlight">
+                        <span class="result-label">Receita recuperada com ClinicFlow</span>
+                        <span class="result-value gain" id="recovered-revenue">R$ 21.000</span>
+                        <span class="result-sublabel">por mês (70% de conversão)</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Investimento na plataforma</span>
+                        <span class="result-value">R$ 197</span>
+                        <span class="result-sublabel">Plano Pro / mês</span>
+                    </div>
+                    <div class="result-roi">
+                        <span>ROI: <strong id="roi-value">10.557%</strong> no primeiro mês</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="precos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Preços</span>
+                <h2>Escolha o plano ideal para sua clínica</h2>
+                <p class="section-subtitle">Cancele quando quiser. Sem taxa de setup. Sem fidelidade.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Básico</h3>
+                        <div class="pricing-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">97</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <p>Para clínicas iniciando a digitalização</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Agenda online ilimitada</li>
+                        <li><i class="fas fa-check"></i> Cadastro de até 200 pacientes</li>
+                        <li><i class="fas fa-check"></i> Financeiro básico</li>
+                        <li><i class="fas fa-check"></i> Suporte por email</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Financiamento para pacientes</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Prontuário eletrônico</li>
+                        <li class="disabled"><i class="fas fa-times"></i> AI Assistente</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Começar Grátis</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Mais Escolhido</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="pricing-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">197</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <p>Para clínicas que querem crescer</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Tudo do Básico</li>
+                        <li><i class="fas fa-check"></i> Pacientes ilimitados</li>
+                        <li><i class="fas fa-check"></i> <strong>Financiamento para pacientes</strong></li>
+                        <li><i class="fas fa-check"></i> Prontuário eletrônico completo</li>
+                        <li><i class="fas fa-check"></i> Fotos comparativas</li>
+                        <li><i class="fas fa-check"></i> Relatórios avançados</li>
+                        <li class="disabled"><i class="fas fa-times"></i> AI Assistente</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Começar Grátis 30 Dias</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="pricing-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">297</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <p>Para clínicas de alto padrão</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Tudo do Pro</li>
+                        <li><i class="fas fa-check"></i> <strong>AI Assistente</strong> (transcrição)</li>
+                        <li><i class="fas fa-check"></i> Múltiplas unidades</li>
+                        <li><i class="fas fa-check"></i> API para integrações</li>
+                        <li><i class="fas fa-check"></i> Suporte prioritário WhatsApp</li>
+                        <li><i class="fas fa-check"></i> Onboarding personalizado</li>
+                        <li><i class="fas fa-check"></i> Relatórios customizados</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Falar com Vendas</a>
+                </div>
+            </div>
+            <div class="pricing-note">
+                <i class="fas fa-info-circle"></i>
+                <span>No plano Pro e Premium, você ainda ganha <strong>comissão sobre cada financiamento</strong> aprovado (de 0,5% a 2% do valor, dependendo do parceiro).</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Depoimentos</span>
+                <h2>O que dizem as clínicas que já usam</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Antes perdia pelo menos 5 pacientes por mês por falta de financiamento. Com o ClinicFlow, converti 4 desses 5. Só no primeiro mês paguei a assinatura 100x."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DB</div>
+                        <div class="author-info">
+                            <strong>Dra. Bianca Lima</strong>
+                            <span>Clínica Bella Estética - SP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"A agenda inteligente reduziu as faltas em 60%. E o prontuário eletrônico com fotos comparativas impressiona os pacientes. Profissionalismo total."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DR</div>
+                        <div class="author-info">
+                            <strong>Dr. Ricardo Souza</strong>
+                            <span>OdontoPrime - RJ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"A IA que transcreve a consulta é mágica. Economizo quase 2 horas por dia que usava digitando prontuário. Agora foco no que realmente importa: o paciente."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DF</div>
+                        <div class="author-info">
+                            <strong>Dra. Fernanda Costa</strong>
+                            <span>SkinCare Center - MG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Dúvidas frequentes</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>Preciso ser banco para oferecer crédito aos pacientes?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não. Nós somos correspondentes bancários e parceiros de fintechs licenciadas pelo Banco Central. Você apenas oferece o canal de aplicação dentro da sua plataforma. O risco de crédito é do nosso parceiro financeiro. Você recebe o valor integral do tratamento em até 1 dia útil.</p>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>Quanto custa para o paciente? Quais as taxas?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O paciente paga juros competitivos que variam de 1,49% a 2,99% ao mês, dependendo do perfil de crédito. Não cobramos do paciente taxa de adesão, seguro ou letras miúdas. A clínica não paga nada além da assinatura mensal do plano Pro ou Premium.</p>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>Funciona no celular? E se a internet cair?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, o ClinicFlow é 100% responsivo e funciona como um aplicativo web (PWA) no celular. Para clínicas em regiões com conectividade instável, oferecemos modo offline: você continua acessando agenda e prontuários, e os dados sincronizam automaticamente quando a internet voltar.</p>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>Meus dados estão seguros? É compatível com LGPD?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Totalmente. Todos os dados são criptografados em trânsito (TLS 1.3) e em repouso (AES-256). Somos signatários do CDC Digital da ANPD e nossa política de privacidade foi elaborada por advogados especializados em proteção de dados de saúde. Você pode exportar ou excluir dados do paciente a qualquer momento.</p>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>Posso cancelar a qualquer momento?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. Não há contrato de fidelidade. Você pode cancelar diretamente na plataforma ou entrando em contato com nosso suporte. Seus dados permanecem disponíveis para exportação por 90 dias após o cancelamento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Pronto para parar de perder pacientes?</h2>
+                <p>Junte-se a 200+ clínicas que já transformaram sua gestão e faturamento com o ClinicFlow.</p>
+                <div class="cta-buttons">
+                    <a href="#precos" class="btn btn-white btn-large">
+                        <i class="fas fa-rocket"></i>
+                        Testar Grátis por 30 Dias
+                    </a>
+                    <a href="#" class="btn btn-ghost-white btn-large">
+                        <i class="fab fa-whatsapp"></i>
+                        Falar no WhatsApp
+                    </a>
+                </div>
+                <p class="cta-guarantee"><i class="fas fa-shield-alt"></i> Garantia de 30 dias. Cancele quando quiser.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>ClinicFlow</span>
+                    </div>
+                    <p>A plataforma completa para clínicas de estética e odontologia que querem crescer com tecnologia e crédito para pacientes.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Produto</h4>
+                    <a href="#funcionalidades">Funcionalidades</a>
+                    <a href="#precos">Preços</a>
+                    <a href="#demo">Demo</a>
+                    <a href="#">API para Desenvolvedores</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <a href="#">Sobre nós</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Carreiras</a>
+                    <a href="#">Contato</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">LGPD</a>
+                    <a href="#">Contrato de Correspondente</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ClinicFlow Tecnologia Ltda. CNPJ: 00.000.000/0001-00. Todos os direitos reservados.</p>
+                <p class="footer-disclaimer">ClinicFlow atua como correspondente bancário de instituições financeiras devidamente autorizadas pelo Banco Central do Brasil.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

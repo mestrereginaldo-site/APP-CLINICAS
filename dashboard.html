@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ClinicFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-body">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <i class="fas fa-heartbeat"></i>
+            <span>ClinicFlow</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="active">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Agenda</span>
+                <span class="badge">3</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-users"></i>
+                <span>Pacientes</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-file-medical"></i>
+                <span>Prontuários</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-credit-card"></i>
+                <span>Financiamentos</span>
+                <span class="badge new">Novo</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-chart-pie"></i>
+                <span>Financeiro</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-boxes"></i>
+                <span>Estoque</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-robot"></i>
+                <span>AI Assistente</span>
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="#">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+            </a>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sair</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Buscar paciente, agendamento...">
+            </div>
+            <div class="topbar-actions">
+                <button class="btn-icon">
+                    <i class="fas fa-bell"></i>
+                    <span class="dot"></span>
+                </button>
+                <div class="user-menu">
+                    <div class="user-avatar">DL</div>
+                    <div class="user-info">
+                        <span class="user-name">Dra. Lima</span>
+                        <span class="user-role">Admin</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+            <div class="page-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Bem-vinda de volta! Aqui está o resumo da sua clínica hoje.</p>
+                </div>
+                <div class="page-actions">
+                    <button class="btn btn-outline">
+                        <i class="fas fa-download"></i> Exportar
+                    </button>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Novo Paciente
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon bg-blue">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Faturamento (Mês)</span>
+                        <span class="stat-value">R$ 47.350</span>
+                        <span class="stat-change up">
+                            <i class="fas fa-arrow-up"></i> +23% vs mês passado
+                        </span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-green">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Pacientes Novos</span>
+                        <span class="stat-value">34</span>
+                        <span class="stat-change up">
+                            <i class="fas fa-arrow-up"></i> +12% vs mês passado
+                        </span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-purple">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Crédito Aprovado</span>
+                        <span class="stat-value">R$ 18.200</span>
+                        <span class="stat-change up">
+                            <i class="fas fa-arrow-up"></i> +45% vs mês passado
+                        </span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-orange">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Consultas Hoje</span>
+                        <span class="stat-value">8</span>
+                        <span class="stat-change neutral">
+                            <i class="fas fa-minus"></i> Mesmo de ontem
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Grid -->
+            <div class="dashboard-grid">
+                <!-- Chart Section -->
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <h3>Faturamento vs Financiamentos</h3>
+                        <select class="select-sm">
+                            <option>Últimos 7 dias</option>
+                            <option>Últimos 30 dias</option>
+                            <option>Este ano</option>
+                        </select>
+                    </div>
+                    <div class="chart-container">
+                        <div class="chart-y">
+                            <span>50k</span>
+                            <span>40k</span>
+                            <span>30k</span>
+                            <span>20k</span>
+                            <span>10k</span>
+                            <span>0</span>
+                        </div>
+                        <div class="chart-bars">
+                            <div class="chart-group">
+                                <div class="bar bar-revenue" style="height: 60%"></div>
+                                <div class="bar bar-credit" style="height: 35%"></div>
+                                <span class="bar-label">Seg</span>
+                            </div>
+                            <div class="chart-group">
+                                <div class="bar bar-revenue" style="height: 75%"></div>
+                                <div class="bar bar-credit" style="height: 50%"></div>
+                                <span class="bar-label">Ter</span>
+                            </div>
+                            <div class="chart-group">
+                                <div class="bar bar-revenue" style="height: 50%"></div>
+                                <div class="bar bar-credit" style="height: 30%"></div>
+                                <span class="bar-label">Qua</span>
+                            </div>
+                            <div class="chart-group">
+                                <div class="bar bar-revenue" style="height: 85%"></div>
+                                <div class="bar bar-credit" style="height: 60%"></div>
+                                <span class="bar-label">Qui</span>
+                            </div>
+                            <div class="chart-group">
+                                <div class="bar bar-revenue" style="height: 70%"></div>
+                                <div class="bar bar-credit" style="height: 45%"></div>
+                                <span class="bar-label">Sex</span>
+                            </div>
+                            <div class="chart-group">
+                                <div class="bar bar-revenue" style="height: 95%"></div>
+                                <div class="bar bar-credit" style="height: 70%"></div>
+                                <span class="bar-label">Sáb</span>
+                            </div>
+                            <div class="chart-group">
+                                <div class="bar bar-revenue" style="height: 40%"></div>
+                                <div class="bar bar-credit" style="height: 25%"></div>
+                                <span class="bar-label">Dom</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="legend-dot bg-blue"></span>
+                            <span>Faturamento Total</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot bg-purple"></span>
+                            <span>Via Financiamento</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="card activity-card">
+                    <div class="card-header">
+                        <h3>Atividade Recente</h3>
+                        <a href="#" class="link">Ver tudo</a>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon bg-green">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p>Financiamento de <strong>Maria Santos</strong> aprovado</p>
+                                <span class="activity-meta">R$ 3.500 • Há 5 minutos</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon bg-blue">
+                                <i class="fas fa-calendar"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p>Novo agendamento: <strong>João Pereira</strong></p>
+                                <span class="activity-meta">Amanhã, 14:00 • Há 15 minutos</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon bg-purple">
+                                <i class="fas fa-file-medical"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p>Prontuário atualizado: <strong>Ana Clara</strong></p>
+                                <span class="activity-meta">AI Assistente • Há 32 minutos</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon bg-orange">
+                                <i class="fas fa-exclamation"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p>Estoque baixo: <strong>Toxina Botulínica</strong></p>
+                                <span class="activity-meta">3 unidades restantes • Há 1 hora</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon bg-green">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p>Financiamento de <strong>Carlos Eduardo</strong> aprovado</p>
+                                <span class="activity-meta">R$ 5.200 • Há 2 horas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Credit Simulator Widget -->
+            <div class="card credit-simulator">
+                <div class="card-header">
+                    <div>
+                        <h3>Simulador de Crédito para Pacientes</h3>
+                        <p>Simule na frente do paciente e aprove em segundos.</p>
+                    </div>
+                    <span class="badge-live"><i class="fas fa-circle"></i> Online</span>
+                </div>
+                <div class="simulator-form">
+                    <div class="form-group">
+                        <label>Valor do Tratamento (R$)</label>
+                        <input type="number" id="sim-value" value="3500" oninput="updateSimulator()">
+                    </div>
+                    <div class="form-group">
+                        <label>Parcelas</label>
+                        <select id="sim-installments" onchange="updateSimulator()">
+                            <option value="6">6x</option>
+                            <option value="12" selected>12x</option>
+                            <option value="18">18x</option>
+                            <option value="24">24x</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Taxa de Juros (a.m.)</label>
+                        <input type="text" value="1,99%" disabled class="disabled-input">
+                    </div>
+                </div>
+                <div class="simulator-result">
+                    <div class="sim-result-box">
+                        <span class="sim-label">Parcela do Paciente</span>
+                        <span class="sim-value" id="sim-installment">R$ 327,50</span>
+                    </div>
+                    <div class="sim-result-box highlight">
+                        <span class="sim-label">Você Recebe (à vista)</span>
+                        <span class="sim-value" id="sim-total">R$ 3.500,00</span>
+                    </div>
+                    <div class="sim-result-box">
+                        <span class="sim-label">Comissão ClinicFlow</span>
+                        <span class="sim-value" id="sim-fee">R$ 52,50</span>
+                    </div>
+                    <button class="btn btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i> Enviar Proposta ao Paciente
+                    </button>
+                </div>
+            </div>
+
+            <!-- Today's Schedule -->
+            <div class="card schedule-card">
+                <div class="card-header">
+                    <h3>Agenda de Hoje</h3>
+                    <span class="date-badge">27 de Abril, 2026</span>
+                </div>
+                <div class="schedule-timeline">
+                    <div class="schedule-item completed">
+                        <div class="schedule-time">09:00</div>
+                        <div class="schedule-content">
+                            <div class="schedule-patient">
+                                <div class="patient-avatar">MS</div>
+                                <div class="patient-info">
+                                    <strong>Maria Santos</strong>
+                                    <span>Harmonização Facial • R$ 3.500</span>
+                                </div>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-badge done">Concluído</span>
+                                <span class="credit-badge"><i class="fas fa-check-circle"></i> Crédito Aprovado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="schedule-item current">
+                        <div class="schedule-time">10:30</div>
+                        <div class="schedule-content">
+                            <div class="schedule-patient">
+                                <div class="patient-avatar">JP</div>
+                                <div class="patient-info">
+                                    <strong>João Pereira</strong>
+                                    <span>Limpeza + Clareamento • R$ 1.200</span>
+                                </div>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-badge active">Em Andamento</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">14:00</div>
+                        <div class="schedule-content">
+                            <div class="schedule-patient">
+                                <div class="patient-avatar">AC</div>
+                                <div class="patient-info">
+                                    <strong>Ana Clara</strong>
+                                    <span>Bioestimulador • R$ 2.800</span>
+                                </div>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-badge pending">Confirmado</span>
+                                <button class="btn btn-sm btn-outline">Simular Crédito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">16:00</div>
+                        <div class="schedule-content">
+                            <div class="schedule-patient">
+                                <div class="patient-avatar">CE</div>
+                                <div class="patient-info">
+                                    <strong>Carlos Eduardo</strong>
+                                    <span>Implante Capilar • R$ 8.500</span>
+                                </div>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-badge pending">Confirmado</span>
+                                <span class="credit-badge approved"><i class="fas fa-check-circle"></i> Crédito Pré-aprovado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
